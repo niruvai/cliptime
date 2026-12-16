@@ -16,7 +16,7 @@ All data is stored **only on your own computer**, inside Chrome's local extensio
 
 ClipTime makes **no network requests**. It contains no analytics, no tracking, no advertising, no accounts and no remote code. Your copied text, history and snippets are never sent anywhere.
 
-ClipTime is free and open source: anyone can read the code at https://github.com/niruvai/cliptime.
+ClipTime is free and its code is public: anyone can read it at https://github.com/niruvai/cliptime.
 
 ## How long it is kept
 

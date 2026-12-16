@@ -1,8 +1,8 @@
 # ClipTime – Clipboard History & Text Tools
 
-**সম্পূর্ণ ফ্রি ও ওপেন সোর্স Chrome এক্সটেনশন।** Chrome-এ যা কপি করবেন সব সেভ থাকবে — কম্পিউটার (Windows বা Mac) বন্ধ করে আবার চালু করলেও। সাথে এক ক্লিকে ফাঁকা লাইন সরানো, কেস কনভার্টার আর রিইউজেবল স্নিপেট। কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা পেইড প্ল্যান নেই।
+**সম্পূর্ণ ফ্রি Chrome এক্সটেনশন, কোড GitHub-এ খোলা।** Chrome-এ যা কপি করবেন সব সেভ থাকবে — কম্পিউটার (Windows বা Mac) বন্ধ করে আবার চালু করলেও। সাথে এক ক্লিকে ফাঁকা লাইন সরানো, কেস কনভার্টার আর রিইউজেবল স্নিপেট। কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা পেইড প্ল্যান নেই।
 
-*A free, open-source Chrome extension: clipboard history that survives restarts, a one-click blank-line remover, a case converter and reusable text snippets. No account, no ads, no network requests.*
+*A free Chrome extension with public code: clipboard history that survives restarts, a one-click blank-line remover, a case converter and reusable text snippets. No account, no ads, no network requests.*
 
 ![ClipTime](store/screenshot-1-history.png)
 

@@ -35,9 +35,9 @@ UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_ca
 • Placeholders {date} {time}
 
 🔒 PRIVATE BY DESIGN
-Your data never leaves your computer. No account, no tracking, no network requests. Open source on GitHub.
+Your data never leaves your computer. No account, no tracking, no network requests. Code on GitHub.
 
-💯 100% FREE & OPEN SOURCE
+💯 100% FREE
 Every feature is free for everyone — no account, no ads, no paid plan. Source code: https://github.com/niruvai/cliptime
 
 Shortcut: Alt+Shift+V opens ClipTime.
@@ -51,7 +51,7 @@ ClipTime Chrome-এ আপনি যা কপি করেন সব মনে 
 🔠 কেস কনভার্টার — UPPERCASE, lowercase, Title Case, camelCase, snake_case ইত্যাদি; ইংরেজি ↔ বাংলা সংখ্যা।
 ✍️ স্নিপেট — যেকোনো টেক্সট বক্সে ;sig লিখলেই আপনার সিগনেচার বসে যাবে।
 🔒 সব ডেটা আপনার কম্পিউটারেই থাকে, কোথাও পাঠানো হয় না।
-💯 সম্পূর্ণ ফ্রি ও ওপেন সোর্স — কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা পেইড প্ল্যান নেই।
+💯 সম্পূর্ণ ফ্রি — কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা পেইড প্ল্যান নেই।
 
 ### Graphics
 - Icon: `extension/icons/icon128.png`
